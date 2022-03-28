@@ -12,5 +12,5 @@
 ## Menu on Layout Editor
 
 # tools
-* [static timing analyzer]
-* [router]
+* [static timing analyzer](https://github.com/takahirokawaguchi/sfq-adptools/wiki/static-timing-analyzer)
+* [router](https://github.com/takahirokawaguchi/sfq-adptools/wiki/router)
