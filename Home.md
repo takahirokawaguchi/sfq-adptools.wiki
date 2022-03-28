@@ -12,4 +12,4 @@
 # Environment
 ## Cell library
 * adp634s
-* 
+* [ptl_layout](https://github.com/takahirokawaguchi/sfq-adptools/tree/main/library/ptl_layout)
