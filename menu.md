@@ -1,4 +1,6 @@
 # Menu on Schematic Editor
+![menus](https://user-images.githubusercontent.com/2383534/160308273-5c0ca5db-bf73-4165-b7bc-0427e38036a1.png)
+
 ## For router
 * adjust placement to route
 * route all nets
