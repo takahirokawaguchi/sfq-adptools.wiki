@@ -4,9 +4,9 @@
 ## How to install tools for Virtuoso
  (load "PATH/sfq-adptools/source/load.ils")
 
-* Menu
-** Menu on Schematic Editor
-** Menu on Layout Editor
+# Menu
+## Menu on Schematic Editor
+## Menu on Layout Editor
 
 # tools
 * [static timing analyzer]
