@@ -11,7 +11,10 @@ Click SFQ-ADP -> diaplay arrival time -> OK
 * max (min) bias voltage
 > * 100% is nominal voltage 
 > * Selectable in 5% increments
-
+* static timing analysis
+> * off: do not output [timing slacks]()
+> * on: output all [timing slacks]()
+> * filtering: output filtered [timing slacks]
 
 # Function
 * Calculate the arrival times at the pins of the cells
