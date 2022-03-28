@@ -15,7 +15,7 @@ Click SFQ-ADP -> diaplay arrival time -> OK
 > * net_length: net delay is (0.1597 / 0.1875) * the sum of the lengths of the figs in the net
 > * net_length_layout: net delay is (0.1597 / 0.1875) * the sum of the lengths of the wires corresponding to the net in Layout Editor
 * max (min) bias voltage
-> * 100% is nominal voltage 
+> * 0% is the nominal voltage 
 > * Selectable in 5% increments
 * static timing analysis
 > * off: do not output [timing slacks]()
