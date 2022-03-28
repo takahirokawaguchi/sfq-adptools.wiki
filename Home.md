@@ -1,2 +1,3 @@
 # How to install
- git clone 
+ git clone https://github.com/takahirokawaguchi/sfq-adptools
+ 
