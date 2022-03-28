@@ -1,5 +1,7 @@
 # How to use
 Click SFQ-ADP -> diaplay arrival time -> OK
+![sta](https://user-images.githubusercontent.com/2383534/160332663-84c0de6f-5464-4702-a565-ffd2c84e89cb.png)
+
 # Function
 * Calaulate the arrival times at the pins of the cells
 * Display the arrival times
