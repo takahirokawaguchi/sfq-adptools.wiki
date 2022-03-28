@@ -16,3 +16,4 @@ PATH is the directory containing sfq-adptools.
 * adp634s
 * [ptl_layout](https://github.com/takahirokawaguchi/sfq-adptools/tree/main/library/ptl_layout)
 # Technology file
+* [technology_for_ptl_wiring.tf](https://github.com/takahirokawaguchi/sfq-adptools/blob/main/technologyfile/technology_for_ptl_wiring.tf)
