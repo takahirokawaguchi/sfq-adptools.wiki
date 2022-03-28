@@ -3,6 +3,10 @@ Click SFQ-ADP -> diaplay arrival time -> OK
 
 # Option
 ![sta](https://user-images.githubusercontent.com/2383534/160332663-84c0de6f-5464-4702-a565-ffd2c84e89cb.png)
+* net delay
+>
+* zero: net delay is 0
+
 
 # Function
 * Calculate the arrival times at the pins of the cells
