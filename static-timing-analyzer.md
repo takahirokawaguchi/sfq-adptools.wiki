@@ -1,2 +1,16 @@
 # How to use
 Click SFQ-ADP -> diaplay arrival time -> OK
+# Function
+* Calaulate the arrival times at the pins of the cells
+* Display the arrival times
+* Calculate the timing slacks
+* Output the result of the timing slacks
+
+# Configuration
+Edit configuration files (if not, they are automatically generated)
+* inputTimeMap*.txt
+* designIntention_*.csv
+
+# Output
+Timing slacks, the difference of PTL cells
+* timingslack_*.csv
