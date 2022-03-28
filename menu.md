@@ -1,4 +1,4 @@
-# Menu on Schematic editor
+# Menu on Schematic Editor
 ## For router
 * adjust placement to route
 * route all nets
@@ -13,4 +13,5 @@
 * cell translate
 * debug
 
+# Menu on Layout Editor
 
