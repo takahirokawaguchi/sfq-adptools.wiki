@@ -4,7 +4,7 @@
 ## How to install the tools for Virtuoso
 On the Command Interpreter Window (CIW)  
 ``(load "PATH/sfq-adptools/source/load.ils")``  
-PATH is the directory containing sfq-adptools.
+PATH is the path to the directory containing sfq-adptools.
 
 # tools
 * [menu](https://github.com/takahirokawaguchi/sfq-adptools/wiki/menu)
