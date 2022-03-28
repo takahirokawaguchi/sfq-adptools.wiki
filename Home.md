@@ -1,8 +1,10 @@
 # How to install
 ## How to get
-`` git clone https://github.com/takahirokawaguchi/sfq-adptools.git``
+``git clone https://github.com/takahirokawaguchi/sfq-adptools.git``
 ## How to install the tools for Virtuoso
- (load "PATH/sfq-adptools/source/load.ils")
+On the Command Interpreter Window (CIW)
+``(load "PATH/sfq-adptools/source/load.ils")``
+PATH is the directory containing sfq-adptools.
 
 # tools
 * [menu](https://github.com/takahirokawaguchi/sfq-adptools/wiki/menu)
