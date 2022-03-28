@@ -10,7 +10,7 @@
 * translate ptl
 ## Others
 * fillMoatADP
-* displayArrivalTime
+* [displayArrivalTime](https://github.com/takahirokawaguchi/sfq-adptools/wiki/static-timing-analyzer)
 * logicExtraction
 * cell translate
 * debug
