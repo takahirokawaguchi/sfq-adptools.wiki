@@ -3,7 +3,7 @@
 
 ## For router
 * adjust placement to route
-* route all nets
+* [route all nets](https://github.com/takahirokawaguchi/sfq-adptools/wiki/router)
 * route selected nets
 * translate ptl
 ## For PTL routing on Layout editor
