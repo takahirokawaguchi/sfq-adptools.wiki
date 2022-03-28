@@ -1,8 +1,8 @@
 # Functions
 * Calculate the arrival times at the pins of the cells
 * Display arrival times
-* Calculate the timing slacks
-* Output the result of the timing slacks
+* Calculate timing slacks
+* Output a file of timing slacks
 
 # How to use
 Click SFQ-ADP -> diaplay arrival time -> OK
