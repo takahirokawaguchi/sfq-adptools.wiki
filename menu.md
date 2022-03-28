@@ -1,12 +1,12 @@
 # Menu on Schematic editor
-For router
+## For router
 * adjust placement to route
 * route all nets
 * route selected nets
 * translate ptl
-For PTL routing on Layout editor
+## For PTL routing on Layout editor
 * translate ptl
-Others
+## Others
 * fillMoatADP
 * displayArrivalTime
 * logicExtraction
