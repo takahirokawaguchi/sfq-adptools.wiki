@@ -1,3 +1,9 @@
+# Functions
+* Calculate the arrival times at the pins of the cells
+* Display the arrival times
+* Calculate the timing slacks
+* Output the result of the timing slacks
+
 # How to use
 Click SFQ-ADP -> diaplay arrival time -> OK
 
@@ -15,12 +21,6 @@ Click SFQ-ADP -> diaplay arrival time -> OK
 > * off: do not output [timing slacks]()
 > * on: output all [timing slacks]()
 > * filtering: output filtered [timing slacks]
-
-# Function
-* Calculate the arrival times at the pins of the cells
-* Display the arrival times
-* Calculate the timing slacks
-* Output the result of the timing slacks
 
 # Configuration
 Edit configuration files (if not, they are automatically generated)
